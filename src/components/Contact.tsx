@@ -185,7 +185,7 @@ export function Contact() {
             <button
               type="submit"
               disabled={loading}
-              className="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-primary text-primary-foreground font-medium shadow-luxe hover:translate-y-[-2px] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+              className="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-primary text-primary-foreground font-medium shadow-luxe hover:translate-y-[-2px] transition-all disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
             >
               {loading ? "Sending..." : "Send Inquiry"}
               <Send className="h-4 w-4" />
